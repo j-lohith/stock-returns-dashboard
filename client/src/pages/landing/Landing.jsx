@@ -97,7 +97,7 @@ const Landing = React.memo(function Landing({ onOpenDashboard, onLaunchSample })
             <section data-section="hero">
               <div data-col="copy">
                 <span data-eyebrow="true">LEVEL 2 FINANCIAL ANALYTICS</span>
-                <h1>Trad-Session Cumulative Returns, Verified in Seconds.</h1>
+                <h1>Trading-Session Cumulative Returns, Verified in Seconds.</h1>
                 <p>
                   Upload daily closing-price sheets in <strong>.xlsx</strong>,{' '}
                   <strong>.xls</strong>, <strong>.csv</strong>, or{' '}
